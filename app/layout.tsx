@@ -22,12 +22,15 @@ const oswald = Oswald({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://mrsahidmechanic.com"),
+
   title: {
     default: "Mr Sahid Mechanic | Vehicle Electrician in Daman",
     template: "%s | Mr Sahid Mechanic",
   },
+
   description:
     "Mr Sahid Mechanic provides on-road vehicle electrical repair services in Daman, Vapi and nearby areas. Truck, car, bus, battery, alternator, self motor and wiring services available till 12 AM.",
+
   keywords: [
     "vehicle electrician Daman",
     "car electrician",
@@ -40,20 +43,43 @@ export const metadata: Metadata = {
     "emergency mechanic Daman",
     "vehicle wiring repair",
   ],
+
   authors: [{ name: "Mr Sahid Mechanic" }],
   creator: "Mr Sahid Mechanic",
   publisher: "Mr Sahid Mechanic",
+
   formatDetection: {
     telephone: true,
   },
+
+  // =========================
+  // FAVICON / WEBSITE ICON
+  // =========================
+  icons: {
+    icon: [
+      {
+        url: "/images/mr-sahid-logo.png",
+        type: "image/png",
+      },
+    ],
+    shortcut: "/images/mr-sahid-logo.png",
+    apple: "/images/mr-sahid-logo.png",
+  },
+
+  // =========================
+  // OPEN GRAPH
+  // =========================
   openGraph: {
     type: "website",
     locale: "en_IN",
     url: "https://mrsahidmechanic.com",
     siteName: "Mr Sahid Mechanic",
+
     title: "Mr Sahid Mechanic | Vehicle Electrician in Daman",
+
     description:
       "On-road vehicle electrical repair services in Daman, Vapi and Silvassa. Available 24x7 till 12 AM.",
+
     images: [
       {
         url: "/images/og-image.jpg",
@@ -63,16 +89,28 @@ export const metadata: Metadata = {
       },
     ],
   },
+
+  // =========================
+  // TWITTER / X
+  // =========================
   twitter: {
     card: "summary_large_image",
+
     title: "Mr Sahid Mechanic | Vehicle Electrician in Daman",
+
     description:
       "On-road vehicle electrical repair services in Daman, Vapi and Silvassa.",
+
     images: ["/images/og-image.jpg"],
   },
+
+  // =========================
+  // SEO ROBOTS
+  // =========================
   robots: {
     index: true,
     follow: true,
+
     googleBot: {
       index: true,
       follow: true,
@@ -81,9 +119,17 @@ export const metadata: Metadata = {
       "max-snippet": -1,
     },
   },
+
+  // =========================
+  // GOOGLE VERIFICATION
+  // =========================
   verification: {
     google: "YOUR_GOOGLE_VERIFICATION_CODE",
   },
+
+  // =========================
+  // CANONICAL
+  // =========================
   alternates: {
     canonical: "/",
   },

@@ -1,5 +1,5 @@
 "use client";
-
+import NavigationLink from "@/components/NavigationLink";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import {
@@ -101,7 +101,7 @@ export default function Footer() {
             <ul className="space-y-2">
               {quickLinks.map((link) => (
                 <li key={link.href}>
-                  <Link
+                  <NavigationLink
                     href={link.href}
                     onClick={(e) =>
                       navigateWithLoader(e, link.href)
@@ -109,7 +109,7 @@ export default function Footer() {
                     className="text-neutral-400 hover:text-amber-400 text-sm transition-colors"
                   >
                     {link.label}
-                  </Link>
+                  </NavigationLink>
                 </li>
               ))}
             </ul>
@@ -124,7 +124,7 @@ export default function Footer() {
             <ul className="space-y-2">
               {services.map((service) => (
                 <li key={service}>
-                  <Link
+                  <NavigationLink
                     href="/services/"
                     onClick={(e) =>
                       navigateWithLoader(e, "/services/")
@@ -132,7 +132,7 @@ export default function Footer() {
                     className="text-neutral-400 hover:text-amber-400 text-sm transition-colors"
                   >
                     {service}
-                  </Link>
+                  </NavigationLink>
                 </li>
               ))}
             </ul>
