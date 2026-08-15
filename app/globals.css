@@ -1,0 +1,53 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-neutral-950 text-white antialiased;
+  }
+
+  ::selection {
+    @apply bg-amber-400/30 text-amber-400;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+
+/* =========================================
+   SMOOTH REVIEW MARQUEE
+========================================= */
+
+.review-marquee {
+  animation: review-scroll 30s linear infinite;
+  will-change: transform;
+}
+
+/*
+  Pause only when user intentionally
+  hovers over the reviews.
+*/
+
+.review-marquee:hover {
+  animation-play-state: paused;
+}
+
+@keyframes review-scroll {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+

@@ -1,0 +1,41 @@
+(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[939],{6670:function(e,t,r){Promise.resolve().then(r.bind(r,2674))},2674:function(e,t,r){"use strict";r.d(t,{default:function(){return x}});var s=r(7437),a=r(7138),l=r(6463),n=r(3045),i=r(9832),c=r(7583),o=r(9321),u=r(933);let d=[{href:"/",label:"Home"},{href:"/services/",label:"Services"},{href:"/about/",label:"About Us"},{href:"/service-area/",label:"Service Areas"},{href:"/gallery/",label:"Gallery"},{href:"/reviews/",label:"Reviews"},{href:"/faq/",label:"FAQ"},{href:"/contact/",label:"Contact"}],h=["Truck Electrical","Car Electrical","Bus & Tempo","Battery Service","Alternator Repair","Self Motor","Wiring Repair","Breakdown Service"];function x(){let e=(0,l.useRouter)(),t=(t,r)=>{t.preventDefault(),window.location.pathname!==r&&(window.dispatchEvent(new Event("mr-sahid-navigation-start")),setTimeout(()=>{e.push(r)},150))};return(0,s.jsx)("footer",{className:"bg-neutral-900 border-t border-neutral-800 pb-20 md:pb-0",children:(0,s.jsxs)("div",{className:"max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12",children:[(0,s.jsxs)("div",{className:"grid grid-cols-1 md:grid-cols-4 gap-8",children:[(0,s.jsxs)("div",{children:[(0,s.jsxs)(a.default,{href:"/",onClick:e=>t(e,"/"),className:"flex items-center gap-3 mb-4 group",children:[(0,s.jsx)("div",{className:"w-10 h-10 bg-amber-400 rounded-lg flex items-center justify-center",children:(0,s.jsx)(n.Z,{className:"w-6 h-6 text-black"})}),(0,s.jsxs)("div",{children:[(0,s.jsx)("div",{className:"text-sm font-black text-amber-400 tracking-wider",children:"DAMAN 24x7"}),(0,s.jsx)("div",{className:"text-[10px] text-neutral-400 uppercase tracking-widest",children:"Vehicle Electrical"})]})]}),(0,s.jsx)("p",{className:"text-neutral-400 text-sm leading-relaxed",children:"Professional on-road vehicle electrical repair services in Daman, Vapi, Silvassa and nearby areas. Available 24x7 till 12:00 AM."})]}),(0,s.jsxs)("div",{children:[(0,s.jsx)("h4",{className:"text-white font-bold mb-4 text-sm uppercase tracking-wider",children:"Quick Links"}),(0,s.jsx)("ul",{className:"space-y-2",children:d.map(e=>(0,s.jsx)("li",{children:(0,s.jsx)(a.default,{href:e.href,onClick:r=>t(r,e.href),className:"text-neutral-400 hover:text-amber-400 text-sm transition-colors",children:e.label})},e.href))})]}),(0,s.jsxs)("div",{children:[(0,s.jsx)("h4",{className:"text-white font-bold mb-4 text-sm uppercase tracking-wider",children:"Services"}),(0,s.jsx)("ul",{className:"space-y-2",children:h.map(e=>(0,s.jsx)("li",{children:(0,s.jsx)(a.default,{href:"/services/",onClick:e=>t(e,"/services/"),className:"text-neutral-400 hover:text-amber-400 text-sm transition-colors",children:e})},e))})]}),(0,s.jsxs)("div",{children:[(0,s.jsx)("h4",{className:"text-white font-bold mb-4 text-sm uppercase tracking-wider",children:"Contact"}),(0,s.jsxs)("ul",{className:"space-y-3",children:[(0,s.jsx)("li",{children:(0,s.jsxs)("a",{href:"tel:+916201410213",className:"flex items-center gap-3 text-neutral-400 hover:text-amber-400 text-sm transition-colors",children:[(0,s.jsx)(i.Z,{className:"w-4 h-4 shrink-0"}),"+91 62014 10213"]})}),(0,s.jsx)("li",{children:(0,s.jsxs)("a",{href:"https://wa.me/916201410213?text=Hello%20Mr%20Sahid%2C%20I%20need%20vehicle%20repair%20service.",target:"_blank",rel:"noopener noreferrer",className:"flex items-center gap-3 text-neutral-400 hover:text-green-400 text-sm transition-colors",children:[(0,s.jsx)(c.Z,{className:"w-4 h-4 shrink-0"}),"WhatsApp Us"]})}),(0,s.jsxs)("li",{className:"flex items-start gap-3 text-neutral-400 text-sm",children:[(0,s.jsx)(o.Z,{className:"w-4 h-4 shrink-0 mt-0.5"}),(0,s.jsx)("span",{children:"Daman, Vapi, Silvassa & Nearby Areas"})]}),(0,s.jsxs)("li",{className:"flex items-center gap-3 text-neutral-400 text-sm",children:[(0,s.jsx)(u.Z,{className:"w-4 h-4 shrink-0"}),(0,s.jsx)("span",{children:"Service till 12:00 AM"})]})]})]})]}),(0,s.jsx)("div",{className:"mt-10 pt-8 border-t border-neutral-800 text-center",children:(0,s.jsxs)("p",{className:"text-neutral-500 text-sm",children:["\xa9 ",new Date().getFullYear()," Mr Sahid Mechanic. All rights reserved. Daman 24x7 Vehicle Electrical Service."]})})]})})}},8030:function(e,t,r){"use strict";r.d(t,{Z:function(){return c}});var s=r(2265);/**
+ * @license lucide-react v0.400.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */let a=e=>e.replace(/([a-z0-9])([A-Z])/g,"$1-$2").toLowerCase(),l=function(){for(var e=arguments.length,t=Array(e),r=0;r<e;r++)t[r]=arguments[r];return t.filter((e,t,r)=>!!e&&r.indexOf(e)===t).join(" ")};/**
+ * @license lucide-react v0.400.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */var n={xmlns:"http://www.w3.org/2000/svg",width:24,height:24,viewBox:"0 0 24 24",fill:"none",stroke:"currentColor",strokeWidth:2,strokeLinecap:"round",strokeLinejoin:"round"};/**
+ * @license lucide-react v0.400.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */let i=(0,s.forwardRef)((e,t)=>{let{color:r="currentColor",size:a=24,strokeWidth:i=2,absoluteStrokeWidth:c,className:o="",children:u,iconNode:d,...h}=e;return(0,s.createElement)("svg",{ref:t,...n,width:a,height:a,stroke:r,strokeWidth:c?24*Number(i)/Number(a):i,className:l("lucide",o),...h},[...d.map(e=>{let[t,r]=e;return(0,s.createElement)(t,r)}),...Array.isArray(u)?u:[u]])}),c=(e,t)=>{let r=(0,s.forwardRef)((r,n)=>{let{className:c,...o}=r;return(0,s.createElement)(i,{ref:n,iconNode:t,className:l("lucide-".concat(a(e)),c),...o})});return r.displayName="".concat(e),r}},933:function(e,t,r){"use strict";r.d(t,{Z:function(){return s}});/**
+ * @license lucide-react v0.400.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */let s=(0,r(8030).Z)("Clock",[["circle",{cx:"12",cy:"12",r:"10",key:"1mglay"}],["polyline",{points:"12 6 12 12 16 14",key:"68esgv"}]])},9321:function(e,t,r){"use strict";r.d(t,{Z:function(){return s}});/**
+ * @license lucide-react v0.400.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */let s=(0,r(8030).Z)("MapPin",[["path",{d:"M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z",key:"2oe9fu"}],["circle",{cx:"12",cy:"10",r:"3",key:"ilqhr7"}]])},7583:function(e,t,r){"use strict";r.d(t,{Z:function(){return s}});/**
+ * @license lucide-react v0.400.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */let s=(0,r(8030).Z)("MessageCircle",[["path",{d:"M7.9 20A9 9 0 1 0 4 16.1L2 22Z",key:"vv11sd"}]])},9832:function(e,t,r){"use strict";r.d(t,{Z:function(){return s}});/**
+ * @license lucide-react v0.400.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */let s=(0,r(8030).Z)("Phone",[["path",{d:"M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z",key:"foiqr5"}]])},3045:function(e,t,r){"use strict";r.d(t,{Z:function(){return s}});/**
+ * @license lucide-react v0.400.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */let s=(0,r(8030).Z)("Wrench",[["path",{d:"M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z",key:"cbrjhi"}]])},7138:function(e,t,r){"use strict";r.d(t,{default:function(){return a.a}});var s=r(231),a=r.n(s)},6463:function(e,t,r){"use strict";var s=r(1169);r.o(s,"usePathname")&&r.d(t,{usePathname:function(){return s.usePathname}}),r.o(s,"useRouter")&&r.d(t,{useRouter:function(){return s.useRouter}})}},function(e){e.O(0,[231,971,23,744],function(){return e(e.s=6670)}),_N_E=e.O()}]);
